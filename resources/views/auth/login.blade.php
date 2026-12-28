@@ -13,8 +13,8 @@
     <div class="bg-white w-full max-w-md rounded-2xl shadow-sm border border-orange-100 p-8">
         <!-- Logo Bulat -->
         <div class="flex flex-col items-center mb-6">
-            <div class="w-16 h-16 rounded-full bg-[#2E7D32] text-white flex items-center justify-center text-3xl font-bold mb-3 shadow-md">
-                f
+            <div class="flex flex-col items-center gap-2">
+                <img src="{{ asset('images/surplus foodwise logo.png') }}" alt="Logo foodLand" class="w-16 h-16 object-contain rounded-xl bg-white p-1">
             </div>
             <h1 class="text-2xl font-bold text-gray-900">foodLand Mitra</h1>
             <p class="text-sm text-gray-500 mt-1">Masuk untuk kelola diskon tutup warung</p>
